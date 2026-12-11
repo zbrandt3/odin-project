@@ -1,0 +1,1 @@
+following odin project on https://www.theodinproject.com/paths/full-stack-javascript/courses/intermediate-html-and-css
